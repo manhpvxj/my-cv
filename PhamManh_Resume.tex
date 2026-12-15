@@ -1,0 +1,142 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\urlstyle{same}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\setlist[itemize]{leftmargin=1.3em,topsep=3pt,itemsep=2pt,parsep=0pt}
+
+\newcommand{\company}[4]{%
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill Hanoi\\
+  {\small #4}\par
+}
+\newcommand{\project}[3]{%
+  \vspace{4pt}\textbf{#1} --- #2\\
+  {\small\textit{#3}}\par
+}
+
+\begin{document}
+
+{\LARGE\bfseries Pham Van Manh}\\[3pt]
+{\large Full-stack Software Engineer}\par
+\href{tel:0961342548}{0961342548} \enspace|\enspace
+\href{mailto:manhpham0317@gmail.com}{manhpham0317@gmail.com}\\
+\href{https://github.com/manhpvxj}{github.com/manhpvxj} \enspace|\enspace
+\href{https://www.linkedin.com/in/manhpvxj/}{linkedin.com/in/manhpvxj}
+
+\section*{Professional Summary}
+Software Engineer with 4+ years of experience building and maintaining scalable web applications across frontend and backend. Proficient in
+Typescript, React, Next.js, Node.js, with a strong focus on code quality, performance, and
+user experience. Passionate about learning new technologies and applying them to solve real-world problems.
+
+\section*{Technical Skills}
+\textbf{Languages:} TypeScript, JavaScript, Dart, Java, Golang\
+\textbf{Backend:} Node.js, NestJS, Express.js\\
+\textbf{Frontend:} React, Next.js, ReactNative, Flutter, TailwindCSS, HTML/CSS, MUI\\
+\textbf{Databases:} PostgreSQL, MySQL, MongoDB\\
+\textbf{Tools \& Infrastructure:} Git, Docker, Kubernetes, AWS, Linux\\
+\textbf{AI Tools:} Codex, Github Copilot, Claude Code, Agentic patterns\\
+
+\section*{Professional Experience}
+\company{SotaTek}{Jul 2025 -- Present}{Software Engineer}
+{IT outsourcing and consulting company delivering software and digital transformation services.}
+
+\project{Bloom}{Regenerative agriculture platform}
+{Full-stack Developer | TypeScript, React, Next.js, Tailwind CSS, NestJS, PostgreSQL}
+\begin{itemize}
+  \item Established the shared frontend structure, configuration patterns, and reusable components.
+  \item Developed front-end features.
+  \item Integrated GoogleMaps services: Marker, Cluster, Arcage calculation, Drawing, Autocomplete,... for the core feature.
+  \item Developed Backend service using NestJS and AI service using Python.
+  \item Integrated LLM service for the core feature and FarmGPT workflows.
+  \item Led front-end team with 4 members.
+\end{itemize}
+
+\project{StackTrading}{Futures and forex proprietary trading platform}
+{Full-stack Developer | TypeScript, Next.js, Tailwind CSS, NestJS, PostgreSQL}
+\begin{itemize}
+  \item Developed responsive Next.js features, NestJS services, and PostgreSQL schemas for core trading workflows.
+  \item Developed API gateway using Golang
+  \item Integrated 3rd party services for the payment flows: GooglePay, ApplePay, Momo, PayWithCrypto.
+  \item Integrated user payout flows with Dots, Quickbooks.
+  \item Integrated Discord and Slack for notification workflows.
+\end{itemize}
+
+\project{Mint}{Web3 iGaming and entertainment platform}
+{Full-stack Developer | TypeScript, React, Next.js, MUI, NestJS, PostgreSQL}
+\begin{itemize}
+  \item Developed the web application, Telegram Mini App, and reusable UI components with React, Next.js, and MUI.
+  \item Built Backend services using NestJS.
+  \item Integrated txn.pro for crypto payments.
+  \item Integrated Privy for authentication
+  \item Integrated HeroGaming services for game and transaction workflows.
+\end{itemize}
+
+\newpage
+\company{Ominext}{Jul 2024 -- Jun 2025}{Software Engineer}
+{IT services and software outsourcing company serving international clients.}
+
+\project{NOVA}{English-language learning platform in Japan}
+{Front-end Developer | TypeScript, React, Next.js, SCSS, Flutter}
+\begin{itemize}
+  \item Contributed to migrating a legacy Java/JSP application to Spring Boot and Next.js.
+  \item Developed the learning flow for the children's website using Next.js.
+  \item Investigated and resolved critical issues across the web and Flutter mobile applications.
+\end{itemize}
+
+\project{MTB}{Learning system for patients with Alzheimer's disease}
+{Front-end Developer | TypeScript, React, Next.js, TailwindCSS}
+\begin{itemize}
+  \item Built the frontend structure, reusable components, and shared configuration for the development team.
+  \item Built responsive Next.js features for patient learning workflows.
+  \item Resolved defects affecting application stability.
+  \item Participated in peer code reviews.
+\end{itemize}
+
+\project{Nursingcare}{Nursing home management and family monitoring system}
+{Front-end Developer | TypeScript, React, SCSS}
+\begin{itemize}
+  \item Built the shared frontend structure, component patterns, and configuration for the development team.
+  \item Developed responsive interfaces for operational staff in end-to-end care workflows.
+  \item Investigated and resolved production defects in core care workflows.
+  \item Supported team execution through task breakdown and alignment across contributors.
+\end{itemize}
+
+\vspace{6pt}
+\company{Rencity}{Aug 2023 -- Jul 2024}{Full-stack Developer}
+{Rental platform connecting users with rooms and apartments.}
+{\small\textit{Dart, TypeScript, Flutter, Next.js, NestJS, MySQL}}\par
+\begin{itemize}
+  \item Developed the web application alongside the existing mobile platform.
+  \item Integrated third-party services for payment and notification flows.
+  \item Improved backend performance by reducing N+1 queries, adding indexes, and caching frequently accessed data.
+  \item Resolved race conditions in concurrent operations to maintain data consistency.
+  \item Participated in sprint planning and peer code reviews.
+\end{itemize}
+
+\vspace{6pt}
+\company{Tesosoft}{Apr 2022 -- Jul 2023}{Front-end Developer}
+{Software development company building websites, applications, and business systems.}
+\begin{itemize}
+  \item Implemented QR code and barcode scanning for \textbf{AMK}, a customer loyalty app, and developed its React admin portal.
+  \item Built the lucky wheel feature and shopping cart flow in React Native for \textbf{Aiwado}, a loyalty app for client.
+\end{itemize}
+
+\section*{Education}
+\textbf{Hanoi University of Civil and Engineering} \hfill Sep 2019 -- Apr 2024\\
+Major: Intelligence Technology
+
+\section*{Languages}
+\textbf{English:} Conversational
+
+\end{document}
